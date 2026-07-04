@@ -1,0 +1,43 @@
+pdf_graph,description,output_path,input_files
+4.1,Kapacita GET /ping Node.js,02_kapacitni_grafy/get_ping/kapacita_get_ping_node_rps_vs_p99.png,capacity_curves.csv|capacity_boundaries.csv
+4.2,Kapacita GET /ping Deno,02_kapacitni_grafy/get_ping/kapacita_get_ping_deno_rps_vs_p99.png,capacity_curves.csv|capacity_boundaries.csv
+4.3,Kapacita GET /ping Bun,02_kapacitni_grafy/get_ping/kapacita_get_ping_bun_rps_vs_p99.png,capacity_curves.csv|capacity_boundaries.csv
+4.4,Kapacita POST /items Node.js,02_kapacitni_grafy/post_items/kapacita_post_items_node_rps_vs_p99.png,capacity_curves.csv|capacity_boundaries.csv
+4.5,Kapacita POST /items Deno,02_kapacitni_grafy/post_items/kapacita_post_items_deno_rps_vs_p99.png,capacity_curves.csv|capacity_boundaries.csv
+4.6,Kapacita POST /items Bun,02_kapacitni_grafy/post_items/kapacita_post_items_bun_rps_vs_p99.png,capacity_curves.csv|capacity_boundaries.csv
+4.7,Kapacita GET /items Node.js,02_kapacitni_grafy/get_items/kapacita_get_items_node_rps_vs_p99.png,capacity_curves.csv|capacity_boundaries.csv
+4.8,Kapacita GET /items Deno,02_kapacitni_grafy/get_items/kapacita_get_items_deno_rps_vs_p99.png,capacity_curves.csv|capacity_boundaries.csv
+4.9,Kapacita GET /items Bun,02_kapacitni_grafy/get_items/kapacita_get_items_bun_rps_vs_p99.png,capacity_curves.csv|capacity_boundaries.csv
+4.10,Kapacita GET /compute Node.js,02_kapacitni_grafy/get_compute/kapacita_get_compute_node_rps_vs_p99.png,capacity_curves.csv|capacity_boundaries.csv
+4.11,Kapacita GET /compute Deno,02_kapacitni_grafy/get_compute/kapacita_get_compute_deno_rps_vs_p99.png,capacity_curves.csv|capacity_boundaries.csv
+4.12,Kapacita GET /compute Bun,02_kapacitni_grafy/get_compute/kapacita_get_compute_bun_rps_vs_p99.png,capacity_curves.csv|capacity_boundaries.csv
+4.13,Boxplot RPS GET /ping 4000,01_horizontalni_boxploty/get_ping_rps_mean__01_4000_RPS.png,boxplot_final_long.csv
+4.14,Boxplot RPS GET /ping 5900,01_horizontalni_boxploty/get_ping_rps_mean__02_5900_RPS.png,boxplot_final_long.csv
+4.15,Boxplot RPS GET /ping 9000,01_horizontalni_boxploty/get_ping_rps_mean__03_9000_RPS.png,boxplot_final_long.csv
+4.16,Boxplot P99 GET /ping 4000,01_horizontalni_boxploty/get_ping_p99_latency_ms__01_4000_RPS.png,boxplot_final_long.csv
+4.17,Boxplot P99 GET /ping 5900,01_horizontalni_boxploty/get_ping_p99_latency_ms__02_5900_RPS.png,boxplot_final_long.csv
+4.18,Boxplot P99 GET /ping 9000,01_horizontalni_boxploty/get_ping_p99_latency_ms__03_9000_RPS.png,boxplot_final_long.csv
+4.19,Boxplot DB P99 POST /items 1000,01_horizontalni_boxploty/post_items_db_p99_latency_ms__01_1000_RPS.png,boxplot_final_long.csv
+4.20,Boxplot DB P99 POST /items 2000,01_horizontalni_boxploty/post_items_db_p99_latency_ms__02_2000_RPS.png,boxplot_final_long.csv
+4.21,Boxplot DB P99 POST /items 3000,01_horizontalni_boxploty/post_items_db_p99_latency_ms__03_3000_RPS.png,boxplot_final_long.csv
+4.22,Boxplot DB TTFB P99 POST /items 1000,01_horizontalni_boxploty/post_items_db_ttfb_p99_ms__01_1000_RPS.png,boxplot_final_long.csv
+4.23,Boxplot DB TTFB P99 POST /items 2000,01_horizontalni_boxploty/post_items_db_ttfb_p99_ms__02_2000_RPS.png,boxplot_final_long.csv
+4.24,Boxplot DB TTFB P99 POST /items 3000,01_horizontalni_boxploty/post_items_db_ttfb_p99_ms__03_3000_RPS.png,boxplot_final_long.csv
+4.25,Boxplot DB P99 GET /items 1000,01_horizontalni_boxploty/get_items_db_p99_latency_ms__01_1000_RPS.png,boxplot_final_long.csv
+4.26,Boxplot DB P99 GET /items 2000,01_horizontalni_boxploty/get_items_db_p99_latency_ms__02_2000_RPS.png,boxplot_final_long.csv
+4.27,Boxplot DB P99 GET /items 3000,01_horizontalni_boxploty/get_items_db_p99_latency_ms__03_3000_RPS.png,boxplot_final_long.csv
+4.28,Boxplot DB TTFB P99 GET /items 1000,01_horizontalni_boxploty/get_items_db_ttfb_p99_ms__01_1000_RPS.png,boxplot_final_long.csv
+4.29,Boxplot DB TTFB P99 GET /items 2000,01_horizontalni_boxploty/get_items_db_ttfb_p99_ms__02_2000_RPS.png,boxplot_final_long.csv
+4.30,Boxplot DB TTFB P99 GET /items 3000,01_horizontalni_boxploty/get_items_db_ttfb_p99_ms__03_3000_RPS.png,boxplot_final_long.csv
+4.31,Boxplot P99 GET /compute 4000,01_horizontalni_boxploty/get_compute_p99_latency_ms__01_4000_RPS.png,boxplot_final_long.csv
+4.32,Boxplot P99 GET /compute 6000,01_horizontalni_boxploty/get_compute_p99_latency_ms__02_6000_RPS.png,boxplot_final_long.csv
+4.33,Boxplot P99 GET /compute 8000,01_horizontalni_boxploty/get_compute_p99_latency_ms__03_8000_RPS.png,boxplot_final_long.csv
+4.34,Boxplot RPS GET /compute 4000,01_horizontalni_boxploty/get_compute_rps_mean__01_4000_RPS.png,boxplot_final_long.csv
+4.35,Boxplot RPS GET /compute 6000,01_horizontalni_boxploty/get_compute_rps_mean__02_6000_RPS.png,boxplot_final_long.csv
+4.36,Boxplot RPS GET /compute 8000,01_horizontalni_boxploty/get_compute_rps_mean__03_8000_RPS.png,boxplot_final_long.csv
+4.37,CPU a RAM GET /ping,03_cpu_ram_nejvyssi_zatez/cpu_ram_get_ping_nejvyssi_zatez.png,resource_high_load.csv
+4.38,CPU a RAM GET /compute,03_cpu_ram_nejvyssi_zatez/cpu_ram_get_compute_nejvyssi_zatez.png,resource_high_load.csv
+5.1,DB P99 GET /items,04_pokrocila_db_analyza/db_latence_get_items_p99.png,h2_anova_measurement_only.csv
+5.2,DB TTFB P99 GET /items,04_pokrocila_db_analyza/db_latence_get_items_ttfb_p99.png,h2_anova_measurement_only.csv
+5.3,DB P99 POST /items,04_pokrocila_db_analyza/db_latence_post_items_p99.png,h2_anova_measurement_only.csv
+5.4,DB TTFB P99 POST /items,04_pokrocila_db_analyza/db_latence_post_items_ttfb_p99.png,h2_anova_measurement_only.csv

@@ -1,0 +1,1 @@
+Drží se blízko targetu, bez HTTP chyb, P99 rozumné, ale dropped iterations už nejsou nulové

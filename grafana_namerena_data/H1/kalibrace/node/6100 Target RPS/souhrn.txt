@@ -1,0 +1,2 @@
+Nedrží target, vysoké dropped iterations, VUs naráží na limit, P99 výrazně degradovaná
+Node pořád nevrací HTTP chyby, ale už nestíhá plánovanou zátěž. VUs jsou znovu na maximu a dropped_iterations jsou pořád vysoké.

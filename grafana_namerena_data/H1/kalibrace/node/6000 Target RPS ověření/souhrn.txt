@@ -1,0 +1,2 @@
+Nedrží target, vysoké dropped iterations, P99 degradovaná, VUs téměř na maximu
+potřeba dát ještě 5950 RPS

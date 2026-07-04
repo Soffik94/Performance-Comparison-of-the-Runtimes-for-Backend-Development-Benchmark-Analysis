@@ -1,0 +1,28 @@
+runtime,target_rps,run,scenario,required_complete,missing_required_metrics,has_cpu,has_ram,notes
+node,4000,1,compute,yes,,yes,yes,
+node,4000,2,compute,yes,,yes,yes,Dropped iterations_s: no samples inside inferred measurement window
+node,4000,3,compute,yes,,yes,yes,Dropped iterations_s: no samples inside inferred measurement window
+node,6000,1,compute,yes,,yes,yes,
+node,6000,2,compute,yes,,yes,yes,
+node,6000,3,compute,yes,,yes,yes,
+node,8000,1,compute,yes,,yes,yes,
+node,8000,2,compute,yes,,yes,yes,
+node,8000,3,compute,yes,,yes,yes,
+deno,4000,1,compute,yes,,yes,yes,
+deno,4000,2,compute,yes,,yes,yes,
+deno,4000,3,compute,yes,,yes,yes,
+deno,6000,1,compute,yes,,yes,yes,
+deno,6000,2,compute,yes,,yes,yes,"metric inferred from folder, unit, and missing counterpart"
+deno,6000,3,compute,yes,,yes,yes,
+deno,8000,1,compute,yes,,yes,yes,
+deno,8000,2,compute,yes,,yes,yes,
+deno,8000,3,compute,yes,,yes,yes,
+bun,4000,1,compute,yes,,yes,yes,
+bun,4000,2,compute,yes,,yes,yes,"metric inferred from folder, unit, and missing counterpart"
+bun,4000,3,compute,yes,,yes,yes,"metric inferred from folder, unit, and missing counterpart"
+bun,6000,1,compute,yes,,yes,yes,
+bun,6000,2,compute,yes,,yes,yes,
+bun,6000,3,compute,yes,,yes,yes,
+bun,8000,1,compute,yes,,yes,yes,
+bun,8000,2,compute,yes,,yes,yes,"metric inferred from folder, unit, and missing counterpart"
+bun,8000,3,compute,yes,,yes,yes,

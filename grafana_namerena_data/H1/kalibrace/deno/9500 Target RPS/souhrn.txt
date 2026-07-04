@@ -1,0 +1,1 @@
+Bez HTTP chyb, ale nedrží přesně target; dropped iterations už jsou výrazné

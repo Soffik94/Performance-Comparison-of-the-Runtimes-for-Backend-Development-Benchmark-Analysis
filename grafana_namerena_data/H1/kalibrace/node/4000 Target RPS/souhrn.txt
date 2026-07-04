@@ -1,0 +1,1 @@
+Stabilní, bez HTTP chyb, velmi nízká latence, malý počet dropped iterations

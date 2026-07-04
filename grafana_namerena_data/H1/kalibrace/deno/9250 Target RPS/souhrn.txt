@@ -1,0 +1,1 @@
+Bez HTTP chyb, P99 pořád rozumné, ale nedrží plný target a dropped iterations jsou už výrazné

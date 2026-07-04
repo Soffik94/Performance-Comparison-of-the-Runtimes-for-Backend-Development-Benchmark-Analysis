@@ -1,0 +1,1 @@
+Nedrží target, vysoké dropped iterations, P99 výrazně roste, RPS se po peak fázi propadá

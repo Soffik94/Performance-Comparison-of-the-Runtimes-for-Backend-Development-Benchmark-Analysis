@@ -1,0 +1,2 @@
+Stabilní, drží target, bez HTTP chyb, nízké P99, drobné dropped iterations
+Pokud i druhé 6000 projde podobně jako první, můžeme Node hranici pro /ping pracovně stanovit jako cca 6000 RPS.

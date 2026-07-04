@@ -1,0 +1,1 @@
+Stabilní, velmi nízká latence, minimální dropped iterations, velká rezerva. Výrazně lepší výsledek než node.js

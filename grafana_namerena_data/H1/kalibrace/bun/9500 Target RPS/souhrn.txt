@@ -1,0 +1,1 @@
+Bez HTTP chyb, ale nedrží plný target; výrazné dropped iterations, P99 roste

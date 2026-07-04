@@ -1,0 +1,5 @@
+pdf_table,scenario,analysis,metrics,input_file,result_file,result_filter
+4.2,GET /ping,H1_ping,rps_mean|p99_latency_ms,h1_anova_measurement_only.csv,referencni_vysledky/anova_two_way.csv,analysis=<analysis>;effect=runtime;metric=<metrics>
+4.3,POST /items,H2_write,db_p99_latency_ms|db_ttfb_p99_ms|average_io_rps,h2_anova_measurement_only.csv,referencni_vysledky/anova_two_way.csv,analysis=<analysis>;effect=runtime;metric=<metrics>
+4.4,GET /items,H2_read,db_p99_latency_ms|db_ttfb_p99_ms|average_io_rps,h2_anova_measurement_only.csv,referencni_vysledky/anova_two_way.csv,analysis=<analysis>;effect=runtime;metric=<metrics>
+4.5,GET /compute,H3_compute_supplement,p99_latency_ms|rps_mean,h3_compute_anova_measurement_only.csv,referencni_vysledky/anova_two_way.csv,analysis=<analysis>;effect=runtime;metric=<metrics>

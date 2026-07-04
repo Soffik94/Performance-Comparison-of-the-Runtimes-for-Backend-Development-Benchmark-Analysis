@@ -1,0 +1,1 @@
+Nedrží target, vysoké dropped iterations, P99 přes 100 ms, zátěž už je za stabilní hranou

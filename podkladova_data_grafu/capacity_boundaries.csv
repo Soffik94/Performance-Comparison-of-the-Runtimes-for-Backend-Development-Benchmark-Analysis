@@ -1,0 +1,13 @@
+scenario,runtime,boundary_target_rps,boundary_achieved_rps,boundary_status,boundary_note
+get_compute,node,7000,6992.5,estimated_last_stable,Poslední bod před kalibrací 8000 RPS označenou FAIL.
+get_compute,deno,8000,7985.0,lower_bound_highest_tested,Nejvyšší testovaný stabilní bod; přesná saturace leží nejméně na této hodnotě.
+get_compute,bun,8000,7985.0,lower_bound_highest_tested,Nejvyšší testovaný stabilní bod; přesná saturace leží nejméně na této hodnotě.
+get_items,node,3000,2999.55,estimated_last_stable,Poslední PASS read kalibrace; 4000 RPS selhalo.
+get_items,deno,5000,4996.1,estimated_knee,Poslední bod před výrazným růstem P99 a dropped iterations při 6000 RPS.
+get_items,bun,5000,4997.611111111111,estimated_knee,Poslední bod před výrazným růstem P99 a dropped iterations při 6000 RPS.
+get_ping,node,5900,5888.125,estimated_last_stable,Poslední stabilní kalibrace před prudkou degradací.
+get_ping,deno,9000,8848.75,estimated_last_stable,Poslední stabilní kalibrace před nedodržením targetu nad 9000 RPS.
+get_ping,bun,9000,8863.75,estimated_last_stable,Poslední stabilní kalibrace před nedodržením targetu nad 9000 RPS.
+post_items,node,2500,2498.0055555555555,estimated_last_stable,Poslední PASS write kalibrace před prudkou degradací při 3000 RPS.
+post_items,deno,5000,4996.922222222222,estimated_knee,Poslední bod před výrazným růstem P99 a dropped iterations při 6000 RPS.
+post_items,bun,5000,4995.133333333333,estimated_knee,Poslední bod před výrazným růstem P99 a dropped iterations při 6000 RPS.

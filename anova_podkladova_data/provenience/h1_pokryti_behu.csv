@@ -1,0 +1,28 @@
+runtime,target_rps,run,scenario,required_complete,missing_required_metrics,has_cpu,has_ram,notes
+node,4000,1,ping,yes,,yes,yes,Dropped iterations_s: no samples inside inferred measurement window
+node,4000,2,ping,yes,,yes,yes,Dropped iterations_s: no samples inside inferred measurement window
+node,4000,3,ping,yes,,yes,yes,Dropped iterations_s: no samples inside inferred measurement window
+node,5900,1,ping,yes,,yes,yes,
+node,5900,2,ping,yes,,yes,yes,
+node,5900,3,ping,yes,,yes,yes,
+node,9000,1,ping,yes,,yes,yes,
+node,9000,2,ping,yes,,yes,yes,
+node,9000,3,ping,yes,,yes,yes,
+deno,4000,1,ping,yes,,yes,yes,Dropped iterations_s: no samples inside inferred measurement window
+deno,4000,2,ping,yes,,yes,yes,Dropped iterations_s: no samples inside inferred measurement window
+deno,4000,3,ping,yes,,yes,yes,
+deno,5900,1,ping,yes,,yes,yes,
+deno,5900,2,ping,yes,,yes,yes,
+deno,5900,3,ping,yes,,yes,yes,
+deno,9000,1,ping,yes,,yes,yes,
+deno,9000,2,ping,yes,,yes,yes,
+deno,9000,3,ping,yes,,yes,yes,
+bun,4000,1,ping,yes,,yes,yes,
+bun,4000,2,ping,yes,,yes,yes,
+bun,4000,3,ping,yes,,yes,yes,
+bun,5900,1,ping,yes,,yes,yes,
+bun,5900,2,ping,yes,,yes,yes,
+bun,5900,3,ping,yes,,yes,yes,
+bun,9000,1,ping,yes,,yes,yes,
+bun,9000,2,ping,yes,,yes,yes,
+bun,9000,3,ping,yes,,yes,yes,

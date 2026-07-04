@@ -1,0 +1,2 @@
+6000 RPS ještě prošlo relativně dobře, ale mezi 6000 → 6500 nastal prudký zlom.
+Node sice nevrací chybové HTTP odpovědi, ale už nestíhá odbavovat požadovanou zátěž v požadovaném tempu.
